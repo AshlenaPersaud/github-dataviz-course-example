@@ -1,5 +1,4 @@
-// #region Configuration & DOM References
-// Open Trivia DB Mythology endpoint (10 medium multiple-choice questions)
+//got API from https://opentdb.com/api_config.php
 const API_URL = 'https://opentdb.com/api.php?amount=10&category=20&difficulty=medium&type=multiple';
 
 const outputContainer = document.getElementById('api-output');
@@ -12,7 +11,7 @@ let rightScore = 0;
 let wrongScore = 0;
 let answeredCount = 0;
 
-// Built-in backup Mythology questions (used ONLY if the live API fails or times out)
+// fallback questions
 const FALLBACK_QUESTIONS = [
   {
     question: "The Hippogriff, not to be confused with the Griffon, is a magical creature with the front half of an eagle, and the back half of what?",
@@ -65,21 +64,16 @@ const FALLBACK_QUESTIONS = [
     incorrect_answers: ["Pig", "Ox", "Horse"]
   }
 ];
-// #endregion
 
-// #region Helper Functions
-/**
- * Decodes HTML entities (like &quot; and &#039;) from Open Trivia DB.
- */
+
+
 function decodeHTML(html) {
   const txt = document.createElement('textarea');
   txt.innerHTML = html;
   return txt.value;
 }
 
-/**
- * Resets Right, Wrong, and Answered counts to zero.
- */
+//resets the counter
 function resetScoreboard() {
   rightScore = 0;
   wrongScore = 0;
@@ -87,18 +81,14 @@ function resetScoreboard() {
   updateScoreboard();
 }
 
-/**
- * Updates the scoreboard numbers on screen.
- */
+//updates scoreboards as you play
 function updateScoreboard() {
   rightCountEl.textContent = rightScore;
   wrongCountEl.textContent = wrongScore;
   answeredCountEl.textContent = answeredCount;
 }
 
-/**
- * Adds a 5-second cooldown to the reload button to respect Open Trivia DB's rate limit.
- */
+//shows if reload button is ready
 function startButtonCooldown(seconds = 5) {
   let remaining = seconds;
   reloadBtn.disabled = true;
@@ -115,12 +105,9 @@ function startButtonCooldown(seconds = 5) {
     }
   }, 1000);
 }
-// #endregion
 
-// #region API Fetch Logic
-/**
- * Fetches 10 live Mythology questions from Open Trivia DB.
- */
+
+//getting the questions from the api url
 async function fetchTriviaQuestions() {
   resetScoreboard();
   outputContainer.innerHTML = '<div class="card"><p>Loading Mythology questions...</p></div>';
@@ -160,12 +147,9 @@ async function fetchTriviaQuestions() {
     reloadBtn.textContent = 'Load New Questions';
   }
 }
-// #endregion
 
-// #region Interactive Card Rendering
-/**
- * Renders each Mythology question as an interactive card with clickable answer buttons.
- */
+
+//makes the questions interactive like clickable
 function renderQuestions(questions) {
   outputContainer.innerHTML = '';
 
@@ -234,11 +218,11 @@ function renderQuestions(questions) {
     outputContainer.appendChild(card);
   });
 }
-// #endregion
 
-// #region Event Listeners & Initialization
+
+//sends request and gets questions
 reloadBtn.addEventListener('click', fetchTriviaQuestions);
 
-// Automatically load Mythology questions when HW1112.html opens
+// Automatically load questions
 fetchTriviaQuestions();
-// #endregion
+
