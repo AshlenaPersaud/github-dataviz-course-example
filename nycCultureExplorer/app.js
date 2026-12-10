@@ -1215,10 +1215,34 @@ document.getElementById("legend-toggle")
 
 renderLegend();
 
+function getWebsiteURL(institution) {
+  let website = institution.website?.trim();
 
+  if (!website) {
+    return null;
+  }
+
+  if (!/^https?:\/\//i.test(website)) {
+    website = "https://" + website;
+  }
+
+  try {
+    const url = new URL(website);
+
+    if (
+      ["http:", "https:"].includes(url.protocol) &&
+      url.hostname.includes(".")
+    ) {
+      return url.href;
+    }
+  } catch {
+    return null;
+  }
+
+  return null;
+}
 
 // Generate Google Maps directions URL
-
 
 
 function getDirectionsURL(institution) {
@@ -1286,6 +1310,28 @@ function getDirectionsURL(institution) {
 // Saved Places and Collections inside map popups
 
 function addPopupActions(popupContent, institution) {
+
+    // Visit Website link
+
+    const websiteURL = getWebsiteURL(institution);
+
+    if (websiteURL) {
+
+        const websiteLink = document.createElement("a");
+
+        websiteLink.href = websiteURL;
+        websiteLink.textContent = "Visit Website ↗";
+        websiteLink.target = "_blank";
+        websiteLink.rel = "noopener noreferrer";
+        websiteLink.className = "website-link";
+
+        websiteLink.addEventListener("click", event => {
+            event.stopPropagation();
+        });
+
+        popupContent.appendChild(websiteLink);
+
+    }
 
     // Save Place button
 
