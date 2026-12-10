@@ -561,6 +561,32 @@ directionsLink.addEventListener("click", event => {
 
 card.appendChild(directionsLink);
 
+// Visit Website link inside institution card
+
+const websiteURL = getWebsiteURL(institution);
+
+if (websiteURL) {
+
+    const websiteLink = document.createElement("a");
+
+    websiteLink.className = "website-link";
+
+    websiteLink.textContent = "Visit Website ↗";
+
+    websiteLink.href = websiteURL;
+
+    websiteLink.target = "_blank";
+
+    websiteLink.rel = "noopener noreferrer";
+
+    websiteLink.addEventListener("click", event => {
+        event.stopPropagation();
+    });
+
+    card.appendChild(websiteLink);
+
+}
+
 
 // Save institution button
 
