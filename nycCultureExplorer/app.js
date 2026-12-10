@@ -571,7 +571,10 @@ if (websiteURL) {
 
     websiteLink.className = "website-link";
 
-    websiteLink.textContent = "Visit Website ↗";
+    websiteLink.textContent = new URL(websiteURL)
+        .pathname.toLowerCase().endsWith(".pdf")
+        ? "View Landmark Report (PDF) ↗"
+        : "Visit Website ↗";
 
     websiteLink.href = websiteURL;
 
@@ -1242,30 +1245,43 @@ document.getElementById("legend-toggle")
 renderLegend();
 
 function getWebsiteURL(institution) {
-  let website = institution.website?.trim();
 
-  if (!website) {
-    return null;
-  }
+    const links = [
+        institution.website,
+        institution.landmarkReport
+    ];
 
-  if (!/^https?:\/\//i.test(website)) {
-    website = "https://" + website;
-  }
+    for (let link of links) {
 
-  try {
-    const url = new URL(website);
+        if (typeof link !== "string" || !link.trim()) {
+            continue;
+        }
 
-    if (
-      ["http:", "https:"].includes(url.protocol) &&
-      url.hostname.includes(".")
-    ) {
-      return url.href;
+        link = link.trim();
+
+        if (!/^https?:\/\//i.test(link)) {
+            link = "https://" + link;
+        }
+
+        try {
+
+            const url = new URL(link);
+
+            if (
+                ["http:", "https:"].includes(url.protocol) &&
+                url.hostname.includes(".")
+            ) {
+                return url.href;
+            }
+
+        } catch {
+            continue;
+        }
+
     }
-  } catch {
-    return null;
-  }
 
-  return null;
+    return null;
+
 }
 
 // Generate Google Maps directions URL
@@ -1346,7 +1362,10 @@ function addPopupActions(popupContent, institution) {
         const websiteLink = document.createElement("a");
 
         websiteLink.href = websiteURL;
-        websiteLink.textContent = "Visit Website ↗";
+        websiteLink.textContent = new URL(websiteURL)
+                .pathname.toLowerCase().endsWith(".pdf")
+                ? "View Landmark Report (PDF) ↗"
+                : "Visit Website ↗";
         websiteLink.target = "_blank";
         websiteLink.rel = "noopener noreferrer";
         websiteLink.className = "website-link";
