@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NYC Cultural Explorer</title>
+
+    <!-- MapLibre -->
+    <link href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" rel="stylesheet">
+
+    <!-- Our stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>NYC Cultural Explorer</h1>
+        <p>Discover the culture of New York City.</p>
+    </header>
+
+    <main>
+
+        <aside id="sidebar">
+            
+            <label class="filter-label" for="search">
+                Explore NYC
+            </label>
+
+            <input
+                type="search"
+                id="search"
+                placeholder="Search institutions..."
+            >
+
+            <label class="filter-label" for="category-filter">
+            Cultural Category
+            </label>
+
+            <select id="category-filter">
+                <option value="all">All Categories</option>
+            </select>
+
+            <label class="filter-label" for="borough-filter">
+                Borough
+            </label>
+
+            <select id="borough-filter">
+                <option value="all">All Boroughs</option>
+            </select>
+
+
+            <label class="filter-label" for="sort">
+                Sort By
+            </label>
+
+            <select id="sort">
+                <option value="az">Name: A–Z</option>
+                <option value="za">Name: Z–A</option>
+            </select>
+            <button id="clear-filters">Clear Filters</button>
+            <button id="saved-button">Saved Places</button>
+            <button id="collections-button">My Collections</button>
+            <div id="collections-panel" hidden>
+
+    <h3>My Collections</h3>
+
+    <input
+        type="text"
+        id="collection-name"
+        placeholder="Enter collection name..."
+        maxlength="60"
+    >
+
+    <button id="create-collection">
+        + Create Collection
+    </button>
+
+    <div id="collections-list"></div>
+
+</div>
+
+            <p id="results-count"></p>
+
+            <div id="institution-list"></div>
+
+        </aside>
+
+        <section id="map">
+
+            <div id="map-legend">
+
+                <button id="legend-toggle"
+                        aria-expanded="true"
+                        aria-controls="legend-content">
+                    Map Legend ▾
+                </button>
+
+            <div id="legend-content"></div>
+
+        </div>
+
+</section>
+
+    </main>
+
+    <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+    <script src="app.js"></script>
+
+</body>
+</html>

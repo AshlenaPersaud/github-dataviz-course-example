@@ -1,0 +1,2082 @@
+[
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -74.01375579519738,
+        40.703816216918035
+      ]
+    },
+    "name": "Alexander Hamilton U.S. Custom House",
+    "tel": "(212) 514-3700",
+    "url": "http://www.oldnycustomhouse.gov/",
+    "adress1": "1 Bowling Grn",
+    "address2": "",
+    "city": "New York",
+    "zip": "10004.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -74.06303178855111,
+        40.615120837755356
+      ]
+    },
+    "name": "Alice Austen House Museum",
+    "tel": "(718) 816-4506",
+    "url": "http://www.aliceausten.org/",
+    "adress1": "2 Hylan Blvd",
+    "address2": "",
+    "city": "Staten Island",
+    "zip": "10305.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.94729768541572,
+        40.833853500753314
+      ]
+    },
+    "name": "American Academy of Arts and Letters",
+    "tel": "(212) 368-5900",
+    "url": "http://www.artsandletters.org/",
+    "adress1": "633 W. 155th St.",
+    "address2": "",
+    "city": "New York",
+    "zip": "10032.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.97810302110001,
+        40.76162497138548
+      ]
+    },
+    "name": "American Folk Art Museum",
+    "tel": "(212) 265-1040",
+    "url": "http://www.folkartmuseum.org/",
+    "adress1": "45 West 53rd Street",
+    "address2": "",
+    "city": "New York",
+    "zip": "10019.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -74.0396848374904,
+        40.69905626244391
+      ]
+    },
+    "name": "American Immigration History Center",
+    "tel": "(212) 363-3200",
+    "url": "http://www.ellisisland.org/",
+    "adress1": "Ellis Island",
+    "address2": "",
+    "city": "New York",
+    "zip": "0.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.97364816377815,
+        40.78082623457644
+      ]
+    },
+    "name": "American Museum of Natural History",
+    "tel": "(212) 769-5100",
+    "url": "http://www.amnh.org/",
+    "adress1": "Central Park West at 79th Street",
+    "address2": "",
+    "city": "New York",
+    "zip": "10024.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -74.00701187920873,
+        40.72352659262823
+      ]
+    },
+    "name": "American Numismatic Society",
+    "tel": "(212) 571-4470",
+    "url": "http://www.numismatics.org/",
+    "adress1": "75 Varick St",
+    "address2": "11th Floor",
+    "city": "New York",
+    "zip": "10013.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.96597045258356,
+        40.76882422895272
+      ]
+    },
+    "name": "Americas Society",
+    "tel": "(212) 249-8950",
+    "url": "http://as.americas-society.org/",
+    "adress1": "680 Park Ave.",
+    "address2": "",
+    "city": "New York",
+    "zip": "10021.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.99963036903092,
+        40.721127449476676
+      ]
+    },
+    "name": "Anne Frank Center USA",
+    "tel": "(212) 431-7993",
+    "url": "http://www.annefrank.com/",
+    "adress1": "38 Crosby Street",
+    "address2": "5th Floor",
+    "city": "New York",
+    "zip": "10012.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.96428395726613,
+        40.76983378265351
+      ]
+    },
+    "name": "Asia Society",
+    "tel": "(212) 288-6400",
+    "url": "http://www.asiasociety.org/",
+    "adress1": "725 Park Avenue",
+    "address2": "",
+    "city": "New York",
+    "zip": "10021.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.94654590494326,
+        40.83358228246046
+      ]
+    },
+    "name": "Audubon Terrace",
+    "tel": "",
+    "url": "http://www.washington-heights.us/history/archives/audubon_terrace_museum_group_102.html",
+    "adress1": "Broadway at 155 Street",
+    "address2": "",
+    "city": "New York",
+    "zip": "10032.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.80557949995756,
+        40.87177831678272
+      ]
+    },
+    "name": "Bartow-Pell Mansion",
+    "tel": "(718) 885-1461",
+    "url": "http://bartowpellmansionmuseum.org/index.php",
+    "adress1": "895 Shore Road",
+    "address2": "Pelham Bay Park",
+    "city": "Bronx",
+    "zip": "10464.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.82489046385625,
+        40.762886331946646
+      ]
+    },
+    "name": "Bowne House",
+    "tel": "(718) 359-0528",
+    "url": "http://www.bownehouse.org/",
+    "adress1": "37-01 Bowne Street",
+    "address2": "",
+    "city": "Queens",
+    "zip": "11354.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.87974874003561,
+        40.87823644134894
+      ]
+    },
+    "name": "Bronx Historical Society & Musem",
+    "tel": "(718) 881-8900",
+    "url": "http://www.bronxhistoricalsociety.org/",
+    "adress1": "3309 Bainbridge Ave",
+    "address2": "",
+    "city": "Bronx",
+    "zip": "10467.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.91975017724828,
+        40.83102977992849
+      ]
+    },
+    "name": "Bronx Museum of the Arts (BXMA)",
+    "tel": "(718) 681-6000",
+    "url": "http://www.bronxmuseum.org/",
+    "adress1": "1040 Grand Concourse",
+    "address2": "",
+    "city": "Bronx",
+    "zip": "10456.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.94401601383748,
+        40.67450699609931
+      ]
+    },
+    "name": "Brooklyn Children's Museum",
+    "tel": "(718) 735-4400",
+    "url": "http://www.brooklynkids.org/",
+    "adress1": "145 Brooklyn Avenue",
+    "address2": "",
+    "city": "Brooklyn",
+    "zip": "11213.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.99240540393131,
+        40.694802974910445
+      ]
+    },
+    "name": "Brooklyn Historical Society",
+    "tel": "(718) 222-4111",
+    "url": "http://www.brooklynhistory.org/default/index.html",
+    "adress1": "128 Pierrepont Street",
+    "address2": "",
+    "city": "Brooklyn",
+    "zip": "11201.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.96358506797661,
+        40.67108321212629
+      ]
+    },
+    "name": "Brooklyn Museum",
+    "tel": "(718) 638-5000",
+    "url": "http://www.brooklynmuseum.org/",
+    "adress1": "200 Eastern Parkway",
+    "address2": "",
+    "city": "Brooklyn",
+    "zip": "11238.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -74.00731553374261,
+        40.74789760206738
+      ]
+    },
+    "name": "Chelsea Art Museum",
+    "tel": "(212) 255-0719",
+    "url": "http://www.chelseaartmuseum.org/",
+    "adress1": "556 West 22nd Street",
+    "address2": "",
+    "city": "New York",
+    "zip": "10011.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.97727391968168,
+        40.78587092106756
+      ]
+    },
+    "name": "Children's Museum of Manhattan",
+    "tel": "(212) 721-1234",
+    "url": "http://www.cmom.org/",
+    "adress1": "212 West 83rd Street",
+    "address2": "",
+    "city": "New York",
+    "zip": "10024.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.99883836090484,
+        40.72074946881006
+      ]
+    },
+    "name": "Children's Museum of the Arts",
+    "tel": "(212) 274-0986",
+    "url": "http://cmany.org/intro.php?pn=home",
+    "adress1": "182 Lafayette Street",
+    "address2": "",
+    "city": "New York",
+    "zip": "10012.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.93173408706043,
+        40.86492363574811
+      ]
+    },
+    "name": "Cloisters",
+    "tel": "(212) 923-3700",
+    "url": "http://www.metmuseum.org/cloisters/",
+    "adress1": "99 Margaret Corbin Drive",
+    "address2": "",
+    "city": "New York",
+    "zip": "10040.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.97985598415269,
+        40.57526324252061
+      ]
+    },
+    "name": "Coney Island Museum",
+    "tel": "(718) 372-5159",
+    "url": "http://www.coneyisland.com/",
+    "adress1": "1208 Surf Ave",
+    "address2": "",
+    "city": "Brooklyn",
+    "zip": "11224.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.95778161975461,
+        40.78432573993682
+      ]
+    },
+    "name": "Cooper-Hewitt, National Design Museum",
+    "tel": "(212) 849-8400",
+    "url": "http://www.cooperhewitt.org/",
+    "adress1": "2 East 91st Street",
+    "address2": "",
+    "city": "New York",
+    "zip": "10128.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.97304190142106,
+        40.76210697296256
+      ]
+    },
+    "name": "Dahesh Museum",
+    "tel": "(212) 759-0606",
+    "url": "http://www.daheshmuseum.org",
+    "adress1": "580 Madison Avenue",
+    "address2": "",
+    "city": "New York",
+    "zip": "10022.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.94649318169672,
+        40.83330210970132
+      ]
+    },
+    "name": "Dia at the Hispanic Society",
+    "tel": "(845) 440-0100",
+    "url": "http://www.diabeacon.org/",
+    "adress1": "613 West 155th Street",
+    "address2": "",
+    "city": "New York",
+    "zip": "10032.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -74.00613537578622,
+        40.747894926234274
+      ]
+    },
+    "name": "Dia Art Foundation",
+    "tel": "(212) 989 5566",
+    "url": "http://www.diacenter.org/",
+    "adress1": "535 W 22nd Street",
+    "address2": "",
+    "city": "New York",
+    "zip": "10011.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.98731863959442,
+        40.757501085511855
+      ]
+    },
+    "name": "Discovery Times Square Exposition",
+    "tel": "(866) 987-9692",
+    "url": "http://www.discoverytsx.com/nyc/",
+    "adress1": "226 W 44th St",
+    "address2": "",
+    "city": "New York",
+    "zip": "1036.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -74.00290417204171,
+        40.72245118852784
+      ]
+    },
+    "name": "Drawing Center",
+    "tel": "(212) 219-2166",
+    "url": "http://www.drawingcenter.org/about_visit.cfm",
+    "adress1": "35 Wooster St.",
+    "address2": "",
+    "city": "New York",
+    "zip": "10013.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.92383914748758,
+        40.86713092093551
+      ]
+    },
+    "name": "Dyckman Farmhouse",
+    "tel": "(212) 304-9422",
+    "url": "http://www.dyckmanfarmhouse.org/",
+    "adress1": "4881 Broadway",
+    "address2": "",
+    "city": "New York",
+    "zip": "10034.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.99272306225821,
+        40.72495970416682
+      ]
+    },
+    "name": "East Village History Project",
+    "tel": "(212) 614-8702",
+    "url": "http://leshp.org/",
+    "adress1": "308 Bowery",
+    "address2": "",
+    "city": "New York",
+    "zip": "10012.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.95136760111666,
+        40.793098920789426
+      ]
+    },
+    "name": "El Museo del Barrio",
+    "tel": "(212) 831-7272",
+    "url": "http://www.elmuseo.org/",
+    "adress1": "1230 Fifth Ave",
+    "address2": "",
+    "city": "New York",
+    "zip": "10029.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -74.04132161794243,
+        40.69820755330298
+      ]
+    },
+    "name": "Ellis Island Museum",
+    "tel": "(212) 363-3200",
+    "url": "http://www.ellisisland.org/",
+    "adress1": "Ellis Island",
+    "address2": "",
+    "city": "New York",
+    "zip": "0.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -74.01133926317924,
+        40.703399275987856
+      ]
+    },
+    "name": "Fraunces Tavern Museum",
+    "tel": "(212) 425-1778",
+    "url": "http://www.frauncestavernmuseum.org/",
+    "adress1": "54 Pearl Street",
+    "address2": "",
+    "city": "New York",
+    "zip": "10004.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.96708040539806,
+        40.77105465350546
+      ]
+    },
+    "name": "Frick Collection",
+    "tel": "(212) 288-0700",
+    "url": "http://www.frick.org/",
+    "adress1": "1 E. 70th Street",
+    "address2": "",
+    "city": "New York",
+    "zip": "10021.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -74.07387774290744,
+        40.6151652240151
+      ]
+    },
+    "name": "Garibaldi-Meucci Museum",
+    "tel": "(718) 442-1608",
+    "url": "http://statenislandusa.com/pages/garibaldi.html",
+    "adress1": "420 Tompkins Avenue",
+    "address2": "",
+    "city": "Staten Island",
+    "zip": "10305.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.96174204015233,
+        40.77916564085246
+      ]
+    },
+    "name": "Goethe-Institut New York",
+    "tel": "(212) 439-8700",
+    "url": "http://www.goethe.de/ins/us/ney/deindex.htm",
+    "adress1": "1014 Fifth Avenue",
+    "address2": "",
+    "city": "New York",
+    "zip": "10028.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.9430684626868,
+        40.77611345003038
+      ]
+    },
+    "name": "Gracie Mansion",
+    "tel": "(212)-570-4751",
+    "url": "http://www.nyc.gov/html/om/html/gracie.html",
+    "adress1": "89th Street at East End Avenue",
+    "address2": "Carl Schurz Park",
+    "city": "New York",
+    "zip": "10128.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.91397962918033,
+        40.85874716978858
+      ]
+    },
+    "name": "Hall Of Fame For Great Americans",
+    "tel": "(718) 289-5161",
+    "url": "http://www.bcc.cuny.edu/hallofFame/",
+    "adress1": "Hall of Fame Terrace & Sedgwick Avenue",
+    "address2": "",
+    "city": "Bronx",
+    "zip": "10453.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -74.03231077573365,
+        40.60900866850688
+      ]
+    },
+    "name": "Harbor Defense Museum of Fort Hamilton",
+    "tel": "(718) 630-4349",
+    "url": "http://www.harbordefensemuseum.com/",
+    "adress1": "230 Sheridan Loop",
+    "address2": "",
+    "city": "Brooklyn",
+    "zip": "11252.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.94682282230515,
+        40.833452146758084
+      ]
+    },
+    "name": "Hispanic Society of America Museum",
+    "tel": "(212) 926-2234",
+    "url": "http://www.hispanicsociety.org/",
+    "adress1": "613 West 155th Street",
+    "address2": "",
+    "city": "New York",
+    "zip": "10032.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.89098784384107,
+        40.87835786499017
+      ]
+    },
+    "name": "Holocaust Museum & Studies Center",
+    "tel": "(718) 817-7700",
+    "url": "http://www.holocauststudies.org/",
+    "adress1": "75 W 205th St",
+    "address2": "",
+    "city": "Bronx",
+    "zip": "10468.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -74.01808694309555,
+        40.67557193487433
+      ]
+    },
+    "name": "Hudson Waterfront Museum and Showboat Barge",
+    "tel": "(718) 624-4719",
+    "url": "http://www.waterfrontmuseum.org/",
+    "adress1": "290 Conover St.",
+    "address2": "",
+    "city": "Brooklyn",
+    "zip": "11231.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.983836726072,
+        40.756021151222605
+      ]
+    },
+    "name": "International Center of Photography",
+    "tel": "(212) 857-0000",
+    "url": "http://www.icp.org/",
+    "adress1": "1133 Avenue Of The Americas",
+    "address2": "",
+    "city": "New York",
+    "zip": "10036.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -74.0008918064129,
+        40.764783273941696
+      ]
+    },
+    "name": "Intrepid Sea-Air-Space Museum",
+    "tel": "(212) 245-0072",
+    "url": "http://www.intrepidmuseum.org/",
+    "adress1": "Pier 86 12th Ave. & 46th Street",
+    "address2": "",
+    "city": "New York",
+    "zip": "10036.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.93765514503832,
+        40.76695661305254
+      ]
+    },
+    "name": "Isamu Noguchi Garden Museum",
+    "tel": "(718) 204-7088",
+    "url": "http://www.noguchi.org/",
+    "adress1": "32-37 Vernon Boulevard",
+    "address2": "",
+    "city": "Long Island City",
+    "zip": "11106.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.99749410687575,
+        40.719194628210495
+      ]
+    },
+    "name": "Italian American Museum",
+    "tel": "(212) 965-9000",
+    "url": "http://www.italianamericanmuseum.org/",
+    "adress1": "155 Mulberry St.",
+    "address2": "",
+    "city": "New York",
+    "zip": "10013.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -74.00664185516354,
+        40.72335066225381
+      ]
+    },
+    "name": "Jackie Robinson Museum",
+    "tel": "(212) 290-8600",
+    "url": "http://www.jackierobinson.org/",
+    "adress1": "1 Hudson Square",
+    "address2": "75 Varick Street 2nd Floor",
+    "city": "New York",
+    "zip": "10013.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -74.13812336582549,
+        40.57631283530562
+      ]
+    },
+    "name": "Jacques Marchais Center Museum of Tibetan Art",
+    "tel": "(718) 987-3500",
+    "url": "http://www.tibetanmuseum.org/",
+    "adress1": "338 Lighthouse Avenue",
+    "address2": "",
+    "city": "Staten Island",
+    "zip": "10306.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.94694494514727,
+        40.850220034849166
+      ]
+    },
+    "name": "Jeffrey's Hook lighthouse (Little Red Lighthouse)",
+    "tel": "(212) 304-2365",
+    "url": "http://www.nycgovparks.org/sub_about/parks_divisions/historic_houses/hh_little_red_light.html",
+    "adress1": "178th Street at the Hudson River",
+    "address2": "",
+    "city": "New York",
+    "zip": "10033.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.95718705931057,
+        40.785402256425414
+      ]
+    },
+    "name": "Jewish Museum",
+    "tel": "(212) 423-3200",
+    "url": "http://www.thejewishmuseum.org/index.php",
+    "adress1": "1109 Fifth Ave",
+    "address2": "",
+    "city": "New York",
+    "zip": "10128.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -74.00965483733572,
+        40.75233019732761
+      ]
+    },
+    "name": "John J. Harvey Fireboat",
+    "tel": "",
+    "url": "http://www.fireboat.org/",
+    "adress1": "Pier 66 at West 26th Street",
+    "address2": "",
+    "city": "New York",
+    "zip": "10001.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.80376062063522,
+        40.703042019259755
+      ]
+    },
+    "name": "King Manor Museum",
+    "tel": "(718) 206-0545",
+    "url": "http://www.kingmanor.org/",
+    "adress1": "152-01 Jamaica Avenue",
+    "address2": "",
+    "city": "Queens",
+    "zip": "11432.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.82415641889934,
+        40.763595705057114
+      ]
+    },
+    "name": "Kingsland Homestead",
+    "tel": "(718) 206-0545",
+    "url": "http://www.queenshistoricalsociety.org/kingsland.html",
+    "adress1": "143-35 37th Avenue",
+    "address2": "",
+    "city": "Queens",
+    "zip": "11354.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.93514567999574,
+        40.74396007246262
+      ]
+    },
+    "name": "LaGuardia and Wagner Archives",
+    "tel": "(718) 482-5065",
+    "url": "http://www.laguardiawagnerarchive.lagcc.cuny.edu/defaultc.htm",
+    "adress1": "31-10 Thomson Ave.",
+    "address2": "Fiorello H. LaGuardia Community College/CUNY Room E-238",
+    "city": "Queens",
+    "zip": "11101.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.98618833058292,
+        40.74719709497243
+      ]
+    },
+    "name": "Lee Young Hee Museum of Korean Culture",
+    "tel": "(212) 560-0722",
+    "url": "http://www.lyhkm.org/",
+    "adress1": "2 West 32nd Street",
+    "address2": "Suite 301",
+    "city": "New York",
+    "zip": "10001.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.96381416125242,
+        40.66437995594988
+      ]
+    },
+    "name": "Lefferts Historic House",
+    "tel": "(718) 789-2822",
+    "url": "http://www.prospectpark.org/visit/places/lefferts",
+    "adress1": "Prospect Park Willink Entrance",
+    "address2": "Flatbush and Ocean Avenues and Empire Boulevard",
+    "city": "Brooklyn",
+    "zip": "11215.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.98870226140056,
+        40.75631816305801
+      ]
+    },
+    "name": "Madame Tussauds Wax Museum",
+    "tel": "(800) 246-8872",
+    "url": "http://www.madametussauds.com/NewYork/",
+    "adress1": "234 W. 42nd Street",
+    "address2": "",
+    "city": "New York",
+    "zip": "10036.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.99234604790877,
+        40.72765741724545
+      ]
+    },
+    "name": "Merchant's House Museum",
+    "tel": "(212) 777-1089",
+    "url": "http://www.merchantshouse.com/",
+    "adress1": "29 East Fourth Street",
+    "address2": "",
+    "city": "New York",
+    "zip": "10003.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.96345111145274,
+        40.77942354199044
+      ]
+    },
+    "name": "Metropolitan Museum of Art (MET)",
+    "tel": "(212) 535-7710",
+    "url": "http://www.metmuseum.org/",
+    "adress1": "1000 Fifth Avenue",
+    "address2": "",
+    "city": "New York",
+    "zip": "10028.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.97988117952895,
+        40.75078436678353
+      ]
+    },
+    "name": "Mexican Cultural Institute of New York",
+    "tel": "(212) 217-6422",
+    "url": "http://www.lavitrina.com/",
+    "adress1": "27 E. 39th St.",
+    "address2": "",
+    "city": "New York",
+    "zip": "10016.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.98132148561602,
+        40.74929507249673
+      ]
+    },
+    "name": "Morgan Library and Museum",
+    "tel": "(212) 685-0008",
+    "url": "http://www.themorgan.org/home.asp",
+    "adress1": "225 Madison Avenue",
+    "address2": "",
+    "city": "New York",
+    "zip": "10016.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.93857438792728,
+        40.834447679265466
+      ]
+    },
+    "name": "Morris-Jumel Mansion",
+    "tel": "(212) 923-8008",
+    "url": "http://www.morrisjumel.org/",
+    "adress1": "65 Jumel Terrace",
+    "address2": "",
+    "city": "New York",
+    "zip": "10032.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.95971082928116,
+        40.76052578447419
+      ]
+    },
+    "name": "Mount Vernon Hotel Museum & Garden",
+    "tel": "(212) 838-6878",
+    "url": "http://www.mvhm.org/",
+    "adress1": "421 East 61 Street",
+    "address2": "",
+    "city": "New York",
+    "zip": "10021.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.97499987035063,
+        40.75824830530754
+      ]
+    },
+    "name": "Municipal Art Society",
+    "tel": "(212) 935-3960",
+    "url": "http://mas.org/",
+    "adress1": "457 Madison Avenue",
+    "address2": "",
+    "city": "New York",
+    "zip": "10022.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.92822391104288,
+        40.74634173827231
+      ]
+    },
+    "name": "Museum for African Art",
+    "tel": "(718) 784-7700",
+    "url": "http://www.africanart.org/",
+    "adress1": "36-01 43rd Avenue",
+    "address2": "3rd Floor",
+    "city": "Queens",
+    "zip": "11101.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -74.00912160394257,
+        40.706484588627994
+      ]
+    },
+    "name": "Museum of American Finance",
+    "tel": "(212) 908-4110",
+    "url": "http://www.moaf.org/index",
+    "adress1": "48 Wall Street",
+    "address2": "",
+    "city": "New York",
+    "zip": "10005.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.96690030997947,
+        40.76471562244387
+      ]
+    },
+    "name": "Museum of American Illustration",
+    "tel": "(212) 838-2560",
+    "url": "http://societyillustrators.org/museum/index.cms",
+    "adress1": "128 E. 63d St.",
+    "address2": "",
+    "city": "New York",
+    "zip": "10021.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.98200725142944,
+        40.76740607395742
+      ]
+    },
+    "name": "Museum of Arts & Design (MAD)",
+    "tel": "(212) 299-7777",
+    "url": "http://www.madmuseum.org/",
+    "adress1": "2 Columbus Circle",
+    "address2": "",
+    "city": "New York",
+    "zip": "10019.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.98272584235525,
+        40.77025240986238
+      ]
+    },
+    "name": "Museum of Biblical Art",
+    "tel": "(212) 408-1200",
+    "url": "http://www.mobia.org/",
+    "adress1": "1865 Broadway",
+    "address2": "",
+    "city": "New York",
+    "zip": "10023.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.99919191942232,
+        40.71945394633874
+      ]
+    },
+    "name": "Museum Of Chinese In America",
+    "tel": "(212) 619-4785",
+    "url": "http://www.mocanyc.org/",
+    "adress1": "215 Centre Street",
+    "address2": "",
+    "city": "New York",
+    "zip": "10013.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.99670247583494,
+        40.7247979456424
+      ]
+    },
+    "name": "Museum of Comic and Cartoon Art (MoCCA)",
+    "tel": "(212) 254 3511",
+    "url": "http://www.moccany.org/",
+    "adress1": "594 Broadway",
+    "address2": "Suite 401",
+    "city": "New York",
+    "zip": "10012.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.97442477664784,
+        40.68524514383062
+      ]
+    },
+    "name": "Museum of Contemporary African Diasporan Arts (MoCADA)",
+    "tel": "(718) 230-0492",
+    "url": "http://www.mocada.org/",
+    "adress1": "80 Hanson Place",
+    "address2": "",
+    "city": "Brooklyn",
+    "zip": "11217.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -74.01858571588612,
+        40.705986647371226
+      ]
+    },
+    "name": "Museum of Jewish Heritage",
+    "tel": "(646) 437-4200",
+    "url": "http://www.mjhnyc.org/index.htm",
+    "adress1": "36 Battery Place",
+    "address2": "",
+    "city": "New York",
+    "zip": "10280.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.97700363152086,
+        40.76118664102449
+      ]
+    },
+    "name": "Museum of Modern Art (MoMA)",
+    "tel": "(212) 708-9400",
+    "url": "http://www.moma.org/",
+    "adress1": "11 West 53rd Street",
+    "address2": "",
+    "city": "New York",
+    "zip": "10019.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.95191697462884,
+        40.792509034510005
+      ]
+    },
+    "name": "Museum of the City of New York",
+    "tel": "(212) 534-1672",
+    "url": "http://www.mcny.org",
+    "adress1": "1220 Fifth Avenue",
+    "address2": "",
+    "city": "New York",
+    "zip": "10029.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.92451017252192,
+        40.75694448741239
+      ]
+    },
+    "name": "Museum of the Moving Image",
+    "tel": "(718) 784-4520",
+    "url": "http://www.movingimage.us/site/site.php",
+    "adress1": "35 Avenue at 36 Street",
+    "address2": "",
+    "city": "Queens",
+    "zip": "11106.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.95849177369215,
+        40.78361316720407
+      ]
+    },
+    "name": "National Academy Museum",
+    "tel": "(212) 369-4880",
+    "url": "https://nationalacademy.org/index.asp",
+    "adress1": "1083 5th Avenue",
+    "address2": "",
+    "city": "New York",
+    "zip": "10128.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -74.07373713057605,
+        40.64094901557986
+      ]
+    },
+    "name": "National Lighthouse Museum",
+    "tel": "(718) 556-1681",
+    "url": "http://statenislandusa.com/pages/lighthouse.html",
+    "adress1": "1 Lighthouse Plaza",
+    "address2": "",
+    "city": "Staten Island",
+    "zip": "10301.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -74.01372704598201,
+        40.704321256986034
+      ]
+    },
+    "name": "National Museum of the American Indian",
+    "tel": "(212) 514-3700",
+    "url": "http://www.nmai.si.edu/",
+    "adress1": "1 Bowling Green",
+    "address2": "",
+    "city": "New York",
+    "zip": "10004.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -74.01091566131102,
+        40.70965448747792
+      ]
+    },
+    "name": "National September 11 Memorial & Museum at the World Trade Center",
+    "tel": "(212) 227-7722",
+    "url": "http://www.911memorial.org/",
+    "adress1": "1 Liberty Plaza",
+    "address2": "20th Floor",
+    "city": "New York",
+    "zip": "10006.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.96024812606315,
+        40.78124233583781
+      ]
+    },
+    "name": "Neue Galerie New York",
+    "tel": "(212) 628-6200",
+    "url": "http://www.neuegalerie.org/",
+    "adress1": "1048 Fifth Avenue",
+    "address2": "",
+    "city": "New York",
+    "zip": "10028.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.99283879250072,
+        40.722346701845474
+      ]
+    },
+    "name": "New Museum of Contemporary Art",
+    "tel": "(212) 219-1222",
+    "url": "http://www.newmuseum.org/",
+    "adress1": "235 Bowery",
+    "address2": "",
+    "city": "New York",
+    "zip": "10002.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -74.00693426094169,
+        40.72557180583998
+      ]
+    },
+    "name": "New York City Fire Museum",
+    "tel": "(212) 691-1303",
+    "url": "http://www.nycfiremuseum.org/",
+    "adress1": "278 Spring Street",
+    "address2": "",
+    "city": "New York",
+    "zip": "10012.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -74.00811754401903,
+        40.70347829082743
+      ]
+    },
+    "name": "New York City Police Museum",
+    "tel": "(212) 480-3100",
+    "url": "http://www.nycpolicemuseum.org/",
+    "adress1": "100 Old Slip",
+    "address2": "",
+    "city": "New York",
+    "zip": "10038.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.85168679568561,
+        40.74714778785817
+      ]
+    },
+    "name": "New York Hall of Science",
+    "tel": "(718) 699-0005",
+    "url": "http://www.nysci.org/",
+    "adress1": "47-01 111th Street",
+    "address2": "",
+    "city": "Queens",
+    "zip": "11368.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.97425753844574,
+        40.77927324139346
+      ]
+    },
+    "name": "New York Historical Society",
+    "tel": "(212) 873-3400",
+    "url": "https://www.nyhistory.org/web/",
+    "adress1": "2 West 77th Street",
+    "address2": "",
+    "city": "New York",
+    "zip": "10024.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.9791241123914,
+        40.752422920262084
+      ]
+    },
+    "name": "New York Tolerance Center",
+    "tel": "(212) 697-1180",
+    "url": "http://www.kintera.org/site/pp.asp?c=fwLYKnN8LzH&b=242506",
+    "adress1": "50 E 42nd St",
+    "address2": "",
+    "city": "New York",
+    "zip": "10017.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.9900259713183,
+        40.69052369812635
+      ]
+    },
+    "name": "New York Transit Museum",
+    "tel": "(718) 694-4915",
+    "url": "http://www.mta.info/mta/museum/",
+    "adress1": "Boerum Pl. & Schermenhorn Street",
+    "address2": "",
+    "city": "Brooklyn",
+    "zip": "0.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.96902249723335,
+        40.802913999614184
+      ]
+    },
+    "name": "Nicholas Roerich Museum",
+    "tel": "(212) 864-7752",
+    "url": "http://www.roerich.org/",
+    "adress1": "319 West 107 Street",
+    "address2": "",
+    "city": "New York",
+    "zip": "10025.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -74.10177203630597,
+        40.64431194442387
+      ]
+    },
+    "name": "Noble Maritime Collection",
+    "tel": "(718) 447-6490",
+    "url": "http://www.noblemaritime.org/",
+    "adress1": "1000 Richmond Terrace",
+    "address2": "",
+    "city": "Staten Island",
+    "zip": "10301.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.98461861468387,
+        40.672993473207185
+      ]
+    },
+    "name": "Old Stone House",
+    "tel": "(718) 768-3195",
+    "url": "http://www.theoldstonehouse.org/",
+    "adress1": "326 5th Avenue",
+    "address2": "",
+    "city": "Brooklyn",
+    "zip": "11215.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.94621241792795,
+        40.74583946863492
+      ]
+    },
+    "name": "P.S. 1 Contemporary Art Center",
+    "tel": "(718) 784-2084",
+    "url": "http://www.ps1.org/",
+    "adress1": "22-25 Jackson Ave.",
+    "address2": "",
+    "city": "Queens",
+    "zip": "11101.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.9776016138105,
+        40.76057363859203
+      ]
+    },
+    "name": "Paley Center For Media (formerly Museum Of Television & Radio)",
+    "tel": "(212) 621-6800",
+    "url": "http://www.paleycenter.org/",
+    "adress1": "25 West 52 Street",
+    "address2": "",
+    "city": "New York",
+    "zip": "10019.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.89314845618621,
+        40.76460725545623
+      ]
+    },
+    "name": "Queens Art Museum - Bulova Corporate Center",
+    "tel": "(516) 624-1910",
+    "url": "http://www.bdg.net/properties/1/",
+    "adress1": "75-20 Astoria Blvd.",
+    "address2": "",
+    "city": "Jackson Heights",
+    "zip": "11386.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.72573660861673,
+        40.74556960429117
+      ]
+    },
+    "name": "Queens County Farm Museum",
+    "tel": "(718) 347-3276",
+    "url": "http://www.queensfarm.org/",
+    "adress1": "73-50 Little Neck Parkway",
+    "address2": "",
+    "city": "Queens",
+    "zip": "11004.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.8467627581779,
+        40.7458428647494
+      ]
+    },
+    "name": "Queens Museum of Art",
+    "tel": "(718) 592-9700",
+    "url": "http://www.queensmuseum.org/",
+    "adress1": "Queens Museum of Art",
+    "address2": "Flushing Meadows Corona Park",
+    "city": "Queens",
+    "zip": "11368.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.97257491067647,
+        40.78285983221266
+      ]
+    },
+    "name": "Rose Center for Earth and Space (Hayden Planetarium)",
+    "tel": "(212) 769-5100",
+    "url": "http://www.haydenplanetarium.org/index.php",
+    "adress1": "15 West 81st Street",
+    "address2": "",
+    "city": "New York",
+    "zip": "10024.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.9799105035754,
+        40.765012313344094
+      ]
+    },
+    "name": "Rose Museum at Carnegie Hall",
+    "tel": "(212) 903-9629",
+    "url": "http://www.carnegiehall.org/textSite/the_basics/art_museum_archives.html",
+    "adress1": "154 West 57th Street",
+    "address2": "",
+    "city": "New York",
+    "zip": "0.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.99779152534921,
+        40.74002038014153
+      ]
+    },
+    "name": "Rubin Museum of Art",
+    "tel": "(212) 620-5000",
+    "url": "http://www.rmanyc.org/",
+    "adress1": "150 West 17th Street",
+    "address2": "",
+    "city": "New York",
+    "zip": "10011.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -74.21650281989129,
+        40.5409783547753
+      ]
+    },
+    "name": "Sandy Ground Historical Society",
+    "tel": "(718) 317-5796",
+    "url": "http://statenislandusa.com/pages/sandy_ground.html",
+    "adress1": "1538 Woodrow Road",
+    "address2": "",
+    "city": "Staten Island",
+    "zip": "0.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.98008843538526,
+        40.74944689567966
+      ]
+    },
+    "name": "Scandinavia House: The Nordic Center in America",
+    "tel": "(212) 879-9779",
+    "url": "http://www.scandinaviahouse.org/",
+    "adress1": "58 Park Ave.",
+    "address2": "",
+    "city": "New York",
+    "zip": "10016.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.94099076053165,
+        40.814612726277666
+      ]
+    },
+    "name": "Schomburg Center for Research in Black Culture",
+    "tel": "(212) 491-2200",
+    "url": "http://www.nypl.org/research/sc/sc.html",
+    "adress1": "515 Malcolm X Boulevard",
+    "address2": "",
+    "city": "New York",
+    "zip": "10037.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.98224232560065,
+        40.73875919099525
+      ]
+    },
+    "name": "School of Visual Arts Museum",
+    "tel": "(212) 592-2145",
+    "url": "http://www.schoolofvisualarts.edu/sa/index.jsp?sid0=201&page_id=482&event_id=865",
+    "adress1": "209 E. 23rd St.",
+    "address2": "",
+    "city": "New York",
+    "zip": "10010.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -74.19758929841912,
+        40.51521434364335
+      ]
+    },
+    "name": "Seguine Mansion",
+    "tel": "(718) 667-6042",
+    "url": "http://www.historichousetrust.org/item.php?i_id=38",
+    "adress1": "440 Seguine Avenue",
+    "address2": "",
+    "city": "Staten Island",
+    "zip": "10307.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -74.01756806833069,
+        40.70565752977975
+      ]
+    },
+    "name": "Skyscraper Museum",
+    "tel": "(212) 968-1961",
+    "url": "http://www.skyscraper.org/home.htm",
+    "adress1": "39 Battery Place",
+    "address2": "",
+    "city": "New York",
+    "zip": "10280.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.95891102040586,
+        40.78300947618501
+      ]
+    },
+    "name": "Solomon R. Guggenheim Museum",
+    "tel": "(212) 423-3500",
+    "url": "http://www.guggenheim.org/",
+    "adress1": "1071 Fifth Avenue",
+    "address2": "",
+    "city": "New York",
+    "zip": "10128.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.9735078210536,
+        40.76147030101873
+      ]
+    },
+    "name": "Sony Wonder Technology Lab",
+    "tel": "(212) 833-8100",
+    "url": "http://wondertechlab.sony.com/",
+    "adress1": "550 Madison Ave",
+    "address2": "Sony Plaza",
+    "city": "New York",
+    "zip": "10022.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -74.00372094057576,
+        40.70660335756895
+      ]
+    },
+    "name": "South Street Seaport Museum",
+    "tel": "(212) 748-8600",
+    "url": "http://www.southstreetseaportmuseum.org/",
+    "adress1": "12 Fulton Street",
+    "address2": "",
+    "city": "New York",
+    "zip": "10038.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -74.10189210518134,
+        40.64270888224811
+      ]
+    },
+    "name": "Staten Island Children's Museum",
+    "tel": "(718) 273-2060",
+    "url": "http://www.statenislandkids.org/",
+    "adress1": "1000 Richmond Terr.",
+    "address2": "",
+    "city": "Staten Island",
+    "zip": "10301.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -74.0776650626922,
+        40.64436917860095
+      ]
+    },
+    "name": "Staten Island Museum / Staten Island Institute of Arts & Sciences",
+    "tel": "(718) 727-1135",
+    "url": "http://www.statenislandmuseum.org/",
+    "adress1": "75 Stuyvesant Pl.",
+    "address2": "",
+    "city": "Staten Island",
+    "zip": "10301.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.94772615470191,
+        40.808245476168075
+      ]
+    },
+    "name": "Studio Museum in Harlem",
+    "tel": "(212) 864-4500",
+    "url": "http://www.studiomuseum.org",
+    "adress1": "144 West 125th Street",
+    "address2": "",
+    "city": "New York",
+    "zip": "10027.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.98967904824913,
+        40.718687698398995
+      ]
+    },
+    "name": "Tenement Museum",
+    "tel": "(212) 431-0233",
+    "url": "http://www.tenement.org/",
+    "adress1": "108 Orchard Street",
+    "address2": "",
+    "city": "New York",
+    "zip": "10002.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.98501448982452,
+        40.719616728018636
+      ]
+    },
+    "name": "The Freakatorium, El Museo Loco",
+    "tel": "(212) 375-0475",
+    "url": "http://www.freakatorium.com/",
+    "adress1": "57 Clinton St.",
+    "address2": "",
+    "city": "New York",
+    "zip": "10002.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.9380587417615,
+        40.80527638435791
+      ]
+    },
+    "name": "The Jazz Museum in Harlem",
+    "tel": "(212) 348-8300",
+    "url": "http://www.jazzmuseuminharlem.org/",
+    "adress1": "104 E. 126th Street",
+    "address2": "Suite 2D",
+    "city": "New York",
+    "zip": "10035.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.94196177006319,
+        40.66891157732498
+      ]
+    },
+    "name": "The Jewish Children's Museum",
+    "tel": "(718) 467-0600",
+    "url": "http://www.jcmonline.org/",
+    "adress1": "792 Eastern Pkwy",
+    "address2": "",
+    "city": "Brooklyn",
+    "zip": "11213.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.99392966775832,
+        40.74700837582729
+      ]
+    },
+    "name": "The Museum at FIT",
+    "tel": "(212) 217-5800",
+    "url": "http://www.fitnyc.edu/306.asp",
+    "adress1": "7th Avenue at West 27th Street",
+    "address2": "",
+    "city": "New York",
+    "zip": "10001.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.98904085250442,
+        40.738642014511264
+      ]
+    },
+    "name": "Theodore Roosevelt Birthplace",
+    "tel": "(212) 260-1616",
+    "url": "http://www.nps.gov/thrb/index.htm",
+    "adress1": "28 East 20th Street",
+    "address2": "",
+    "city": "New York",
+    "zip": "10003.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.98975703078781,
+        40.7276767876997
+      ]
+    },
+    "name": "Ukrainian Museum",
+    "tel": "(212) 228-0110",
+    "url": "http://www.ukrainianmuseum.org/",
+    "adress1": "222 East 6th Street",
+    "address2": "",
+    "city": "New York",
+    "zip": "10003.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.87942471849595,
+        40.877379824668694
+      ]
+    },
+    "name": "Valentine-Varian House",
+    "tel": "(718) 881-8900",
+    "url": "http://www.museumregister.com/US/NewYork/Bronx/ValentineVarianHouse/Info.html",
+    "adress1": "3266 Bainbridge Ave.",
+    "address2": "",
+    "city": "Bronx",
+    "zip": "10467.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.89482257025313,
+        40.89111116729143
+      ]
+    },
+    "name": "Van Cortlandt House Museum",
+    "tel": "(718) 543-3344",
+    "url": "http://www.vancortlandthouse.org/",
+    "adress1": "VAN CRTLANDT MANSION",
+    "address2": "Broadway at West 246th Street",
+    "city": "Bronx",
+    "zip": "10471.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.91165376574718,
+        40.89788471476036
+      ]
+    },
+    "name": "Wave Hill",
+    "tel": "(718) 549-3200",
+    "url": "http://wavehill.org/visit/",
+    "adress1": "West 249th Street & Independence Avenue",
+    "address2": "",
+    "city": "Bronx",
+    "zip": "10471.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.96383434736195,
+        40.773407292902185
+      ]
+    },
+    "name": "Whitney Museum of American Art",
+    "tel": "1 (800) WHITNEY",
+    "url": "http://www.whitney.org/",
+    "adress1": "945 Madison Ave.",
+    "address2": "",
+    "city": "New York",
+    "zip": "10021.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.92079629906307,
+        40.644340681393366
+      ]
+    },
+    "name": "Wyckoff Farmhouse Museum",
+    "tel": "(718) 629-5400",
+    "url": "http://www.wyckoffassociation.org/",
+    "adress1": "5816 Clarendon Ave",
+    "address2": "",
+    "city": "Brooklyn",
+    "zip": "11203.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.99376449363902,
+        40.73802754297413
+      ]
+    },
+    "name": "Leo Baeck Institute",
+    "tel": "(212) 744-6400",
+    "url": "http://www.lbi.org/",
+    "adress1": "15 W. 16th St.",
+    "address2": "",
+    "city": "New York",
+    "zip": "10011.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.99388579658319,
+        40.73807723317813
+      ]
+    },
+    "name": "American Sephardi Federation / Sephardic House",
+    "tel": "(212) 294-8350",
+    "url": "http://www.americansephardifederation.org/",
+    "adress1": "15 W. 16th St.",
+    "address2": "",
+    "city": "New York",
+    "zip": "10011.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.99379427245329,
+        40.73795994708654
+      ]
+    },
+    "name": "YIVO Institute for Jewish Research",
+    "tel": "(212) 246-6860",
+    "url": "http://www.yivoinstitute.org/",
+    "adress1": "15 W. 16th St.",
+    "address2": "",
+    "city": "New York",
+    "zip": "10011.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.99392890421056,
+        40.738015384101416
+      ]
+    },
+    "name": "American Jewish Historical Society",
+    "tel": "(212) 294-6160",
+    "url": "http://www.ajhs.org/",
+    "adress1": "15 W. 16th St.",
+    "address2": "",
+    "city": "New York",
+    "zip": "10011.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.99381737049632,
+        40.738045683847
+      ]
+    },
+    "name": "Yeshiva University Museum",
+    "tel": "(212) 294-8330",
+    "url": "http://www.yumuseum.org/",
+    "adress1": "15 W. 16th St.",
+    "address2": "",
+    "city": "New York",
+    "zip": "10011.0"
+  },
+  {
+    "the_geom": {
+      "type": "Point",
+      "coordinates": [
+        -73.99386877223978,
+        40.737986764588406
+      ]
+    },
+    "name": "Center For Jewish History",
+    "tel": "(212) 294-8301",
+    "url": "http://www.cjh.org",
+    "adress1": "15 W. 16th St.",
+    "address2": "",
+    "city": "New York",
+    "zip": "10011.0"
+  }
+]
