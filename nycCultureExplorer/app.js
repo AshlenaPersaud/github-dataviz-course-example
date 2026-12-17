@@ -1291,53 +1291,46 @@ function getDirectionsURL(institution) {
 
     let destination;
 
-    if (institution.isLandmark) {
+    const borough = institution.borough !== "Unknown"
+        ? institution.borough
+        : "";
 
-        // Use coordinates for landmarks
+    // Search using the institution name first
 
-        if (institution.hasCoordinates) {
-
-            destination =
-                `${institution.latitude},${institution.longitude}`;
-
-        } else if (institution.address) {
-
-            // Use the address if coordinates are unavailable
-
-            destination = [
-                institution.address,
-                institution.borough !== "Unknown"
-                    ? institution.borough
-                    : "New York City",
-                "NY",
-                "USA"
-            ].filter(Boolean).join(", ");
-
-        } else {
-
-            // Fallback to the landmark name
-
-            destination = [
-                institution.name,
-                institution.borough,
-                "New York",
-                "USA"
-            ].filter(Boolean).join(", ");
-
-        }
-
-    } else {
-
-        // Preserve existing institution search method
+    if (institution.name) {
 
         destination = [
             institution.name,
             institution.address,
+            borough,
             institution.city,
-            institution.state,
+            "NY",
             institution.postcode,
             "USA"
         ].filter(Boolean).join(", ");
+
+    } else if (institution.address) {
+
+        // Use the address if the name is unavailable
+
+        destination = [
+            institution.address,
+            borough,
+            "NY",
+            institution.postcode,
+            "USA"
+        ].filter(Boolean).join(", ");
+
+    } else if (institution.hasCoordinates) {
+
+        // Use coordinates as a last resort
+
+        destination =
+            `${institution.latitude},${institution.longitude}`;
+
+    } else {
+
+        destination = "New York City, NY, USA";
 
     }
 
